@@ -11,7 +11,7 @@ env:
 jobs:
   call-terrascan:
     if: github.repository != '$TEMPLATE_REPOSITORY'
-    uses: telekom-mms/.github/.github/workflows/terrascan.yml@main
+    uses: telekom-mms/.github/.github/workflows/terrascan.yml@dadb16cb45c172f719e9e7254db559da7bcb9e0f # main
     with:
       iac_type: terraform
       iac_dir: ./tests
