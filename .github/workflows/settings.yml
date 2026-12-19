@@ -13,6 +13,6 @@ env:
 jobs:
   call-settings:
     if: github.repository != '$TEMPLATE_REPOSITORY'
-    uses: telekom-mms/.github/.github/workflows/github_repository.yml@main
+    uses: telekom-mms/.github/.github/workflows/github_repository.yml@1fc1014a10b327bd0dd361bceb8ce6b92fdebfe9 # main
     secrets:
       GH_APP_CREDENTIALS_TOKEN: ${{ secrets.GH_APP_CREDENTIALS_TOKEN }}
